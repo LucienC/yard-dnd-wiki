@@ -13,6 +13,6 @@ relations:
 ---
 Elowen Marr, the Hierophant, is the spiritual leader of the Tarradin, a 7-foot artificial being with six eyes, multiple arms and wings. Her wings have been described as wings of fire, and she has also been described as six-winged. A cleric, she is described as a disciple of Asherah.
 
-She was first mentioned as the one who would have the Concordant Flame Ledger. On meeting the party she calmed them, revealed the truth of the world and commanded them to return the Flame Ledger.
+She was first mentioned as the one who would have the Concordant Flame Ledger. On meeting the party she calmed them; she later showed Stonebeard the truth of the world and commanded the party to bring the Flame Ledger back.
 
-Marr later arrested Stonebeard for terrorism and was involved in the proceedings at his trial. Though described as potentially corrupt, she is determined to find the truth. She has also interrogated Rone Callidus in his cell.
+Marr later arrested Stonebeard for terrorism and was involved in the proceedings at his trial. She says her commitment is to the truth. She has also interrogated Rone Callidus in his cell.

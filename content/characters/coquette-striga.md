@@ -5,7 +5,7 @@ created: 2026-10-29
 relations:
   - Selenia Whiterose: acquaintance of (ep. 4) — Coquette Striga possesses Selenia Whiterose's body.
   - The Crossroads: member of (ep. 60)
-  - Stonebeard: enemy of (ep. 61) — Coquette Striga confronts Stonebeard about his actions on Forging Day and demands the truth.
+  - Stonebeard: enemy of (ep. 61) — Coquette Striga confronts Stonebeard about the destruction of the fortress of Gorathan a century earlier and demands the truth.
   - Leonas Azul: ally of (ep. 70) — Helps reluctantly and resents being treated as a friend
 ---
 Coquette Striga is a very old vampire with glowing purple eyes, a member of the Crossroads whose perspective has been described as a little off. She led the Wildfire Brigade during the war. She was the dead elf who attacked the Forging Day celebration and fought the party. Her purple eyes were later seen on the guards who took Princess Selenia.

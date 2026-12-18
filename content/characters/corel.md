@@ -2,7 +2,7 @@
 name: Corel
 created: 2026-10-29
 ---
-Corel is a beautiful woman Rone met in Eagle Rock over Long Dawn. They had a lovely night on the beach, during which she did something to him that he did not notice.
+Corel is a beautiful woman Rone met over Long Dawn near Eagle Rock, at Grave Mirror. They had a lovely night on the beach, during which she did something to him that he did not notice.
 
 What she had done was steal one of Rone's notebooks. She was picking pockets while everyone was busy with Long Dawn, and Rone was just a mark, although she then thought it might be something more.
 

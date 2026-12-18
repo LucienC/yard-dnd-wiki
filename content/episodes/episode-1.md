@@ -16,8 +16,8 @@ cast:
   - Georg Jr.: A baby red dragon, the daughter of Georg and Shozi. She has a stinger on her tail and is left in Georg's care.
   - Coots: A metallic white feline-like creature with flamethrower attachments. It is Stonebeard's companion and is repaired by Barriston Oakenshield.
   - Selenia Whiterose: A 19-year-old princess from Tenala. She is being escorted by the party to the Forging Day celebration.
-  - Lisandre: One of the twin arch druids of Waldein. She is female, wears a cloak of flowers, and is a cousin to Leonas.
-  - Failen: One of the twin arch druids of Waldein. He is male, wears a cloak of autumn leaves, and is a cousin to Leonas.
+  - Lisandre: One of the twin arch druids of Waldein. She is female and a cousin to Leonas.
+  - Failen: One of the twin arch druids of Waldein. He is male and a cousin to Leonas.
   - Eleon: A High Seraphim from Ustu, the Kingdom of Heaven. He has blue skin, white hair, and wings. He offers to ease Stonebeard's burdens.
   - Barriston Oakenshield: A middle-aged man with a beard and battle-worn armor from Tenala. Stonebeard dragged him wounded off a battlefield during the war.
   - Zyra: A technomancer from Mori, the land of the dead. She is a mix of human and mechanical components and advocates for the benefits of undeath.

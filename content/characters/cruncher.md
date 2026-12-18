@@ -9,7 +9,7 @@ relations:
   - Stonebeard: friend of
   - Rone Callidus: friend of
 ---
-Cruncher is a small, jet-black kenku, a crow-person who speaks by mimicking voices and sounds he has heard. He is playful and friendly.
+Cruncher is a small, jet-black kenku, a crow-person who is taken to speak only by mimicking voices and sounds, though in private he talks normally. He is playful and friendly.
 
 Charmed by Leonas, he helped track the princess's kidnappers. He has carried a message from Princess Selenia, painted a mural of the party in the tavern, recorded and replayed Sankofa's messages, spread a rumor about John Pork for the party, led them to a prison and repeated Stonebeard's words to the crowd at his trial.
 
