@@ -9,10 +9,11 @@ Every page of the wiki is a Markdown file in [`content/`](content/).
 
 Participation, corrections and additions are welcome.
 
-- **On the site:** click "✎ Suggest an edit" at the top of a page. GitHub opens the file, and your
-  change becomes a pull request. You need a GitHub account.
-- **By email:** write to <contact@yard-dnd-wiki.com>. Name the page and, if you can, the episode
-  and timestamp.
+- **On GitHub:** click "✎ Suggest an edit" at the top of a page, then "GitHub". GitHub opens the
+  file, and your change becomes a pull request. You need a GitHub account.
+- **By email:** in the same menu, "Email" opens a message with the page already filled in
+  ("Copy email text" if no mail app opens). You can also write to <contact@yard-dnd-wiki.com>:
+  name the page and, if you can, the episode and timestamp.
 
 ## Preview your changes
 

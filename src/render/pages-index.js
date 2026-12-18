@@ -134,10 +134,14 @@ const aboutPage = (wiki) =>
   </p>
   <p>Participation, corrections and modifications are welcome: ${wiki.series.repo ? `create a
   <a href="https://github.com/${esc(wiki.series.repo)}/pulls" target="_blank" rel="noopener">pull request</a> on GitHub
-  (the "✎ Suggest an edit" link at the top of a page starts one)` : "create a pull request on GitHub"}${wiki.series.suggestEmail ? `, or send an
+  ("✎ Suggest an edit" at the top of a page, then "GitHub", starts one)` : "create a pull request on GitHub"}${wiki.series.suggestEmail ? `, or send an
   email to <a href="mailto:${esc(wiki.series.suggestEmail)}">${esc(wiki.series.suggestEmail)}</a>` : ""}.</p>${wiki.series.suggestEmail ? `
-  <p>In an email, name the page and, if you can, the episode and timestamp. Suggestions are checked against
-  the episodes before they're added. You won't get a reply.</p>` : ""}
+  <p>For an email, choose "Email" in the same menu: it opens a message with the page already filled in. If no
+  mail app opens, "Copy email text" copies it, to paste into your webmail.
+  Add the episode and timestamp if you can. Suggestions are checked against
+  the episodes before they're added. You probably won't get a reply.</p>` : ""}
+  <p>This is a small project, so for now these are the only ways to suggest an edit. If enough people show
+  interest, I'll add others.</p>
   <h2>Illustrations</h2>
   <p>The illustrations were extracted directly from the YouTube videos, in 1080p and 4K.
   Click a picture to see it large, then use the "4K" button to switch size.</p>`,

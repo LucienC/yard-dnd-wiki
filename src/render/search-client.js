@@ -124,4 +124,26 @@ async function init() {
   input.focus();
   if (input.value) run(input.value);
 }
+// The "Suggest an edit" menu: copies the email, closes on Escape or a click elsewhere.
+function initEditMenu() {
+  const menu = document.getElementById("edit-menu");
+  if (!menu) return;
+  document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target)) menu.open = false;
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") menu.open = false;
+  });
+  const copy = document.getElementById("copy-email");
+  copy?.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(copy.dataset.text);
+      copy.textContent = "Copied ✓";
+    } catch {
+      copy.textContent = "Copy failed";
+    }
+    setTimeout(() => (copy.textContent = "Copy email text"), 2000);
+  });
+}
 init();
+initEditMenu();

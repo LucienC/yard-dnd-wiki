@@ -42,3 +42,19 @@ test("footer dates: created from the file, last edited from git, pending when un
   assert.ok(d.pending.has("characters/b.md"));
   assert.ok(!d.pending.has("characters/a.md"));
 });
+
+test("suggest menu: GitHub file link and an email filled in for the page", async () => {
+  const { frame } = await import("../src/render/frame.js");
+  const wiki = {
+    series: { title: "T", repo: "o/r", suggestEmail: "a@b.org" },
+    siteUrl: "https://x.org", characters: [], places: [], episodes: [], pages: [],
+  };
+  const html = frame({ path: "/characters/a.html", title: "A & B", wiki, body: "", source: "characters/a.md" });
+  assert.match(html, /href="https:\/\/github\.com\/o\/r\/edit\/main\/content\/characters\/a\.md"/);
+  const mailto = new URL(html.match(/href="(mailto:[^"]+)"/)[1].replaceAll("&amp;", "&"));
+  assert.equal(mailto.pathname, "a@b.org");
+  assert.equal(mailto.searchParams.get("subject"), "Suggestion: A & B");
+  assert.match(mailto.searchParams.get("body"), /^Page: A & B\r\nLink: https:\/\/x\.org\/characters\/a\.html\r\n/);
+  assert.match(html, /id="copy-email" data-text="To: a@b\.org&#13;&#10;Subject: Suggestion: A &amp; B&#13;&#10;/);
+  assert.doesNotMatch(frame({ path: "/about.html", title: "About", wiki, body: "" }), /id="edit-menu"/);
+});

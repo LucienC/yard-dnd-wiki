@@ -83,8 +83,20 @@ code { background: #f4f4f4; padding: 0 3px; border-radius: 2px; font-size: 13px;
 #sidebar a.github svg { display: block; }
 
 #content { flex: 1; padding: 18px 28px 60px; min-width: 0; max-width: 1100px; }
-#edit-link { float: right; font-size: 13px; margin-top: 10px; color: var(--link, #3366cc); text-decoration: none; }
-#edit-link:hover { text-decoration: underline; }
+#edit-menu { float: right; position: relative; font-size: 13px; margin-top: 10px; }
+#edit-menu summary { list-style: none; cursor: pointer; color: var(--link, #3366cc); }
+#edit-menu summary::-webkit-details-marker { display: none; }
+#edit-menu summary:hover { text-decoration: underline; }
+#edit-menu div {
+  position: absolute; top: 100%; right: 0; z-index: 10; margin-top: 4px; white-space: nowrap;
+  background: var(--bg-page); border: 1px solid var(--border); border-radius: 3px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.12);
+}
+#edit-menu a, #edit-menu button {
+  display: block; width: 100%; padding: 6px 14px; text-align: left; font: inherit;
+  color: var(--link, #3366cc); background: none; border: 0; cursor: pointer;
+}
+#edit-menu a:hover, #edit-menu button:hover { background: #eaecef; text-decoration: none; }
 
 /* ---------- article chrome ---------- */
 h1.page-title {
