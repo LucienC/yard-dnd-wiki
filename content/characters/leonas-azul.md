@@ -20,7 +20,7 @@ He made a pact with Petracore and led the search for the kidnapped Princess Sele
 
 Under the influence of Morcant's relic he drew his bow on Prince Callon. He met Selenia between life and death, killed Dravos, and in Stoke stayed angry at Stonebeard for trusting a demon. He won the necromancer Whisper's affection as "Devon the Conqueror", killed Thornstep as Petracore's champion, and was run through by the Creeping Knight and raised by Rone. In the Ethereal Plane he killed the demon posing as Georg and fought for Selenia's soul, which he carried in a pearl.
 
-Under house arrest he despaired and thought of ending his life, and turned to Selenia's soul. After escaping he received Petracore's vision, gained an Oathbow and became her chosen champion, and the dying goddess empowered his longbow. He revived Selenia by saying "I love you" and remains with her.
+Under house arrest he despaired and thought of ending his life. After escaping he received Petracore's vision, gained an Oathbow and became her chosen champion, and the dying goddess empowered his longbow. He revived Selenia by saying "I love you" and remains with her.
 
 **Devon Rojo.** Leonas sometimes goes by a made-up identity, Devon Rojo, a more swaggering version of himself. In the past he gave that name to Sirene, the woman who would become Whisper, and won her affection. In prison, a century later, he introduced himself to her as "Devon the Conqueror". She later confronted him about the lie.
 

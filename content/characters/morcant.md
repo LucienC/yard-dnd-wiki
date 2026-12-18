@@ -15,4 +15,4 @@ Morcant is a massive goliath cleric who served as the Queen's High Chaplain. He 
 
 He used the relic to manipulate the Queen and was identified as the source of her aggressive actions. Armed also with a gun, he was ultimately subdued by the party and left behind.
 
-A later account names him as the Queen's sergeant-at-arms, who sensed a demonic taint but was persuaded to stand down.
+He later rode out with the Queen to the King's camp, where he sensed a demonic taint and explained that the relic had warped his will.

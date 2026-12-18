@@ -11,7 +11,7 @@ relations:
   - Seth Callidus: child of (ep. 21, 43, 47, 59) — Seth is Rone's undead father.
   - Sarah Callidus: child of (ep. 21, 43, 59) — Sarah is Rone's undead stepmother who considers him her son.
   - Fernello Halfpint: friend of (ep. 25) — Fernello escorts the party through Camp Palethorn and fights alongside them.
-  - Bowman: acquaintance of (ep. 40, 69, 70) — Bowman is a contact of Rone who calls him via sending stone. Rone tells him they are teammates now.
+  - Bowman: acquaintance of (ep. 7, 40, 69, 70) — Bowman is a contact of Rone who calls him via sending stone. Rone tells him they are teammates now.
   - The Crossroads: acquaintance of (ep. 60) — The Crossroads once approached him.
   - Asherah: acquaintance of (ep. 63) — Rone references Asherah as being corrupt.
   - Petracore: friend of (ep. 69)

@@ -8,4 +8,4 @@ relations:
 ---
 Marowyn Redrose is the Dowager, the mother of the Queen and grandmother of Callon. Perceptive and direct, she recognized Rone as a changeling and questioned Georg about his lack of burn scars.
 
-A central figure in the religious conflict, she blessed the party while warning Stonebeard about his behavior, and later observed events and acknowledged the party's actions.
+A central figure at the Queen's camp, she warned Stonebeard about his behavior, and later watched events and acknowledged the party's deeds.

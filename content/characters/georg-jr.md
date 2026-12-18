@@ -2,7 +2,6 @@
 name: Georg Jr.
 aliases: GJ
 race: Pseudo dragon
-class: Fighter
 created: 2026-10-29
 ---
 Georg Jr., known as GJ, is the daughter of Georg and Shozi: a small dragon with a stinger, a breath weapon and immunity to fire, who reads and communicates through emotions. She often rides in her father's shell.
