@@ -21,7 +21,7 @@ const mainPage = (wiki) => {
     description: `Fan wiki of The ${s.title} Dungeons & Dragons campaign: characters, places, relationships and recaps of all ${s.episodeCount} episodes.`,
     body: `
   <h1 class="page-title">Welcome to The ${esc(s.title)} Wiki</h1>
-  <p class="main-lead">${esc(s.title)} is a ${s.episodeCount}-episode Dungeons &amp; Dragons series by <strong>${esc(s.channel)}</strong>,
+  <p class="main-lead">${esc(s.title)} is an ongoing Dungeons &amp; Dragons series by <strong>${esc(s.channel)}</strong>,
   published on <a href="https://www.youtube.com/playlist?list=${esc(s.id)}" target="_blank">YouTube</a> and on <a href="https://www.patreon.com/cw/theyard" target="_blank">The Yard Patreon</a>.</p>
   <h2>Main characters</h2>
   <div class="char-grid">${featured.map((c) => `
