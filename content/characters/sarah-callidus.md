@@ -2,7 +2,7 @@
 name: Sarah Callidus
 aliases: Saraphim
 short: Sarah
-race: Fallen angel
+race: Aasimar
 created: 2026-12-16
 relations:
   - Georg Jr.: guardian of (ep. 60)

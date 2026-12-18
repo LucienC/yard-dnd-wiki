@@ -3,7 +3,6 @@ name: Tom Kench
 aliases: Colonel Kinch
 short: Tom
 race: Human
-class: Fighter
 created: 2026-10-29
 relations:
   - Georg: friend of (ep. 62) — He is described as Georg's 'most cherished childhood friend'.

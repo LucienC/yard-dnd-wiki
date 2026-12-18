@@ -12,6 +12,6 @@ Sirius is a demon rogue and deadly assassin. She entered the story as an enemy, 
 
 She spent months in the forest with Stonebeard, who says he first made the Rope Trick for her. She is also Orion's (Bowman's) ex. She later cut down the kobolds and an ogre to save Stonebeard and revealed that she was pregnant with his twins, Abaddon and Até.
 
-Held in the Fortress of Gorathan, she was found on a slab with a long scar across her belly, and on waking recognized her grown children. She guarded the twins as babies, made her peace with Stonebeard and stayed in Eagle Rock to watch over them, later said to be with them at Grave Mirror. In the Ethereal Plane, Rone heard her voice in his head, still alive and fighting.
+Held in the Fortress of Gorathan, she was found on a slab with a long scar across her belly, and on waking learned that the two young demons were her own children, grown up. She guarded the twins as babies, made her peace with Stonebeard and stayed in Eagle Rock to watch over them, later said to be with them at Grave Mirror. In the Ethereal Plane, Rone heard her voice in his head, still alive and fighting.
 
 She has been mentioned as the twin of the demon Siri, and the DM also used the name Sirius for Siri during the estate encounter.

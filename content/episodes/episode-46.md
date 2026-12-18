@@ -4,7 +4,7 @@ title: Is He Going to Fumble Her Again? | Yard D&D | S1E46
 youtube: NKT0Q63VZCM
 created: 2026-10-29
 cast:
-  - Seth Callidus: Freshly raised, shows Rone the camp and works up the courage to approach Sarah.
+  - Seth Callidus: Freshly raised, shows Rone the camp and pines for Sarah.
   - Rone Callidus: Walks with his future father, and encourages him to settle down and adopt.
   - Leonas Azul: As Devon Rojo, climbs a tree with Sirene, who takes him for a spy.
   - Whisper: Sirene, who wants to raise a deathless army and, secretly, a big family.

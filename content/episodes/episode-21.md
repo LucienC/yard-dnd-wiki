@@ -13,7 +13,7 @@ cast:
   - Cruncher: A small, jet-black kenku who records and replays Sankofa's message.
   - Sensei Water Lotus: Stonebeard and Fernello's dojo teacher, who calls them the closest thing she has to sons.
   - Seth Callidus: The undead hobgoblin assigned as Rone's father when Rone rose from the dead. He works in HVAC.
-  - Sarah Callidus: Seth's undead wife, a fallen angel, who is pregnant and turns out to love Rone's novels.
+  - Sarah Callidus: Seth's undead wife, an aasimar, who is pregnant and turns out to love Rone's novels.
   - Dahlia Azul: Leonas's mother, a short sea elf with frizzy green hair.
   - Jordan Azul: Leonas's father, physically healed but shaken, who reads to Selenia's body.
   - Paloma: Georg's mother, a wealthy healer. She smites Georg for keeping her granddaughter from her, then advises him on being a father.

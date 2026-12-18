@@ -1,6 +1,5 @@
 ---
 name: Sankofa
-race: Human
 class: Wizard
 created: 2026-10-29
 relations:
@@ -12,7 +11,7 @@ relations:
   - Rone Callidus: mentor of (ep. 3) — The party's instructor
   - Cruncher: acquaintance of (ep. 21) — Sends messages through Cruncher
 ---
-Sankofa is a powerful wizard and high-ranking officer of the Tarradin, seen in flowing robes and red glasses. He has trained and led the party, and can stop time, read minds, compel truth and teleport.
+Sankofa is a powerful wizard and high-ranking officer of the Tarradin, seen in flowing robes and red glasses. He has trained and led the party, and can stop time, read minds, cast a Zone of Truth and teleport.
 
 He organized the Forging Day event, locked down the Nexus when it was attacked and led the investigation. In a bar, he confirmed the truth about Operation Anvil and Hammer and warned the party to keep it secret. He has sent them messages through Cruncher.
 

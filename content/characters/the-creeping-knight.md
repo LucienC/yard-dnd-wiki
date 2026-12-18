@@ -2,10 +2,8 @@
 name: The Creeping Knight
 aliases: Vaelithar, Vaelithar Moonfall
 race: God
-class: Fighter
 created: 2026-10-29
 relations:
-  - The Tarradin: member of (ep. 48) — Vaelithar Moonfall is a leader of the Tarradin.
   - Beanut: friend of (ep. 49) — Considers Beanut family
 ---
 The Creeping Knight is the god of Mori, an undead being with power over life and death who appears with a rotten face and black iron armor. He is Rone's god. His true name is Vaelithar Moonfall.
