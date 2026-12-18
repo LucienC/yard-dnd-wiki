@@ -13,4 +13,4 @@ He is the son of Stonebeard and Sirius and the twin brother of Até, carried far
 
 In the Fortress of Gorathan he wanted an honorable fight with his father, who first knelt unarmed before him and then agreed to fight him bare-fisted. He later took up Stonebeard's old axe alongside his own and turned on Rone, Leonas, Vaelithar and Marin, to prove that he was his father's son. The party also found him and his sister as premature babies.
 
-As one of the enemy's strongest generals, he arrived in the Ethereal Plane with a war column to challenge Stonebeard.
+As one of the enemy's strongest generals, he bore down on the party in the Ethereal Plane with a war column to challenge Stonebeard.

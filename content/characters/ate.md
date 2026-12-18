@@ -12,4 +12,4 @@ She is the daughter of Stonebeard and Sirius and the twin sister of Abaddon, car
 
 In the Fortress of Gorathan she set the fathers against each other and blinded Stonebeard, yet secretly told Rone that she had hidden his baby sister Dalia from Centaurus. She wanted to destroy her own baby self so that Centaurus could never use her.
 
-Holding custody of Then, she later arrived in the Ethereal Plane on a throne of bones to finish things with her father.
+Holding custody of Then, she later rode down on the party in the Ethereal Plane on a throne of bones to finish things with her father.

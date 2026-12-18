@@ -19,7 +19,7 @@ cast:
   - Lisandre: One of the twin arch druids of Waldein. She is female, wears a cloak of flowers, and is a cousin to Leonas.
   - Failen: One of the twin arch druids of Waldein. He is male, wears a cloak of autumn leaves, and is a cousin to Leonas.
   - Eleon: A High Seraphim from Ustu, the Kingdom of Heaven. He has blue skin, white hair, and wings. He offers to ease Stonebeard's burdens.
-  - Barriston Oakenshield: A middle-aged man with a beard and battle-worn armor from Tenala. Stonebeard dragged him wounded off a battlefield during the war. He is commanding the army of Tenala.
+  - Barriston Oakenshield: A middle-aged man with a beard and battle-worn armor from Tenala. Stonebeard dragged him wounded off a battlefield during the war.
   - Zyra: A technomancer from Mori, the land of the dead. She is a mix of human and mechanical components and advocates for the benefits of undeath.
   - Alara Stormchaser: A pirate captain from Lieko. She is arguing with Rook Tidewalker over who was invited to speak for their kingdom.
   - Rook Tidewalker: A pirate from Lieko. He is arguing with Alara Stormchaser and claims his name was misspelled on the invitation.

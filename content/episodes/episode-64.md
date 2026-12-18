@@ -9,7 +9,7 @@ cast:
   - Georg: Steadies the others with his aura, and wants to reach his mother in Shattered Cove.
   - Rone Callidus: Hears the demons screaming, calls himself John Pork to Hopper, and at last draws two swords on his friends.
   - Leonas Azul: Admits that they were the people Whisper met a hundred years ago, and names a book to clear the party.
-  - Coots: Speaks for the first time, having smoked, and passes on what Scarab told her.
+  - Coots: Speaks in front of the party for the first time, having smoked, and passes on what Scarab told her.
   - Stillborn: The captured demon, gagged in a gruesome fashion, who insults everyone.
   - Hopper Rockwell: A publisher who agrees to tell the party's side in exchange for everything they earn.
   - Rook Tidewalker: Holds the party at gunpoint as his ship goes down.

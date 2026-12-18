@@ -1,7 +1,6 @@
 ---
 name: Calamity
 race: Kobold
-class: Fighter
 created: 2026-10-29
 relations:
   - Stonebeard: friend of (ep. 59)

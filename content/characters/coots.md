@@ -17,6 +17,6 @@ Coots is a mechanical cat, a metallic white construct made by Stonebeard, with f
 
 She has been repaired by Barriston Oakenshield, fitted with new armor, guided divers, relayed messages and revived Stonebeard with a good berry. She became a committed socialist, holding up a 'Liberation' sign in Manva and teaching the children of Lil Shyd about workers' and constructs' rights. She also kept Prince Callon company.
 
-A ranking officer in the liberation movement, Coots recruited for and led the Georg Force, hunting Scarab. She had once resisted the Apothecary's poison, and clawed out the Apothecary's eye, but ended that fight unresponsive while wearing Colby Guey's explosive collar.
+A ranking officer in the liberation movement, Coots recruited for the Georg Force and hunted Scarab for it. She had once resisted the Apothecary's poison, and clawed out the Apothecary's eye, but ended that fight unresponsive while wearing Colby Guey's explosive collar.
 
-She spoke for the first time after smoking, passing on what Scarab had told her. During the house arrest she killed Edward, unlocked Rone's cell and led him to the others, and was revealed as a talking, gun-wielding agent of Georg Force.
+She first spoke in front of the party after smoking, passing on what Scarab had told her. During the house arrest she killed Edward, unlocked Rone's cell and led him to the others, and was revealed as a talking, gun-wielding agent of Georg Force.
