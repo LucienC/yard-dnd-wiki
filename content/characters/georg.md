@@ -1,6 +1,6 @@
 ---
 name: Georg
-aliases: Shiorg
+aliases: Sheorg
 race: Tortle
 class: Paladin
 created: 2026-10-29
@@ -25,4 +25,4 @@ To save Shozi he offered to serve the Flame Ledger forever, and later humiliated
 
 He was reunited with his daughter both as a hostile grown woman and as a child. After house arrest he escaped, gained a Holy Avenger trident, blinded and then killed the Gape King, and helped bury Petracore. When Shozi fell to Metatron, he savagely stabbed the body. In the Ethereal Plane he was reunited with GJ and Beanut, and the Georg Force bears his name.
 
-At Camp Palethorn, Georg's drag name is Shiorg.
+At Camp Palethorn, Georg's drag name is Sheorg.
