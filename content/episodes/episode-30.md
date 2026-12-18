@@ -19,6 +19,7 @@ cast:
   - Hopper Rockwell: A bullywug agent who unveils John Pork to the crowd.
   - Zipper: An information broker Leonas suggests asking about the ledger.
   - Elowen Marr: The hierophant who keeps the Concordant Flame Ledger.
+  - Goblin Cadets: Persuaded by Stonebeard, they attack John Pork at the unveiling.
   - Corel: Poses as the author John Pork and is attacked by goblin children at the unveiling; the party recognizes her as the woman from Long Dawn.
 places:
   - The Nexus

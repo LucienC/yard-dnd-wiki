@@ -12,6 +12,7 @@ cast:
   - Elowen Marr: Guards Stonebeard for her goddess and refuses to hear any blasphemy.
   - Calamity: Shelters refugees in her bar and admits that she told the guards what she saw.
   - Cruncher: Repeats Stonebeard's words to the crowd at the trial.
+  - Goblin Cadets: Agree to look after a little girl for the party, quarrel with Leonas over the rumors about him and draw their knives.
   - Snibbit: One of four goblins who take an orphan off the party's hands.
   - Rika: One of the four goblins.
   - Tazra: One of the four goblins.

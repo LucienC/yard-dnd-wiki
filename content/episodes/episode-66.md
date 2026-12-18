@@ -19,6 +19,7 @@ cast:
   - Atrium: The ogre guard, who drinks the Apothecary's potion.
   - Nistanzio: Atrium's elf partner.
   - Gary: The halfling still minding the closed McNexus.
+  - Goblin Cadets: In a scene set back in time, they tell Leonas and Rone that they are a disappointment.
   - Tazra: Turns on Rone and Leonas as the refugees arrive.
   - Mimsy: Tries to spit on Rone.
   - Snibbit: Tries to draw Leonas close.

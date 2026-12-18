@@ -10,6 +10,7 @@ cast:
   - Leonas Azul: Tries to calm the others, loses his stolen drugs to a pickpocket and admits he no longer trusts Stonebeard.
   - Georg Jr.: Curls up in her father's shell to comfort him.
   - Hopper Rockwell: John Pork's bullywug agent, who wants 6,000 gold for a forged ledger and breaks his leg leaving the treehouse.
+  - Goblin Cadets: Attack John Pork behind the curtain; she then asks them to be her bodyguards, and they accept.
   - Snibbit: A goblin cadet; John Pork asks her and the other cadets to be bodyguards, and they accept.
   - Rika: A goblin cadet who tells Leonas how much better he looks.
   - Tazra: One of the two goblin cadets still fighting John Pork when the party arrives.
