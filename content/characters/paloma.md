@@ -10,4 +10,4 @@ Paloma is a tortle paladin, a famed healer and physician and a former front-line
 
 At the Broken Fang Tavern, turned into a makeshift hospital, she treated the wounded, her dress torn and bloodied, and fought fiercely. When Georg brought GJ home for the Long Dawn holiday, she smote him across the room for not bringing her granddaughter to meet her sooner, then advised him on being a father.
 
-As a ranking officer of the Lieko Defense Force, she ran the evacuation of Shattered Cove and questioned the party under a Zone of Truth about Drift Wall. She later visited her son during the house arrest and gave Leonas the new Terrence the shark book.
+As a ranking officer of the Lieko Defense Force, she ran the evacuation of Shattered Cove and questioned the party under a Zone of Truth about Drift Wall. She later visited her son during the house arrest and gave Leonas the new Terrence the shark book. She spoke up for the party, so that Georg, Stonebeard and Leonas were only put under house arrest.

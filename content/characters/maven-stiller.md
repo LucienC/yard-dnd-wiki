@@ -7,4 +7,4 @@ relations:
 ---
 Maven Stiller is a short, bald and pompous angel who serves as an envoy of Asherah.
 
-He left with the pure souls.
+He left with the pure souls, unaware that Añalla had been told to kill him.

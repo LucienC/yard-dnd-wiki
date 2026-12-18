@@ -13,6 +13,6 @@ relations:
 ---
 Morcant is a massive goliath cleric who served as the Queen's High Chaplain. He possessed a boxed relic that looked like one of Marikana's scales but was really a device that exerts psychic influence on those who see it, an object credited with miraculous powers.
 
-He used the relic to manipulate the Queen and was identified as the source of her aggressive actions. Armed also with a gun, he was ultimately subdued by the party and left behind.
+He used the relic to manipulate the Queen and was identified as the source of her aggressive actions. Armed also with a gun, he was ultimately subdued by the party. Once the relic was gone he broke down, was spared, and healed Georg and Stonebeard. He said the box and the gun had simply appeared on a table after he prayed to Marikana for a sign.
 
 He later rode out with the Queen to the King's camp, where he sensed a demonic taint and explained that the relic had warped his will.
