@@ -1,0 +1,12 @@
+{
+  "name": "yard-dnd-wiki",
+  "version": "1.0.0",
+  "description": "The wiki of The Yard D&D campaign.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node src/cli.js build",
+    "serve": "node src/cli.js serve"
+  },
+  "engines": { "node": ">=20" }
+}

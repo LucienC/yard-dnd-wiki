@@ -1,0 +1,18 @@
+# Local working files, never published. The wiki itself is content/.
+local/
+data/
+.backup-*/
+pilot/
+CLAUDE.md
+IDEAS.md
+WORKFLOW.md
+
+# Generated site (GitHub builds its own copy)
+out/
+
+# Other local files
+.env
+sync.log
+opencode.json
+PLAN-wiki-architecture.md
+node_modules/

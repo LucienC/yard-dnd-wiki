@@ -1,0 +1,14 @@
+---
+name: Kirana
+race: Succubus
+created: 2026-10-29
+relations:
+  - The Crossroads: member of (ep. 12)
+  - Stonebeard: acquaintance of
+  - Georg: acquaintance of
+  - Leonas Azul: acquaintance of
+  - Rone Callidus: acquaintance of (ep. 66) — Brought Rone to the Crossroads and later threatened to kill him if he had betrayed them
+---
+Kirana is a succubus and an assassin from the Crossroads. She had previously faked her death with the party's help. On meeting Rone again in a shop, bearing a wound on her neck, she gave him a sending stone and connected him with Bowman.
+
+She later fought cultists near the Hollow Fang Guild Hall and afterward offered the party condolences and information. On another occasion she disguised herself as a lizardfolk to visit Rone Callidus, threatening him with a rapier before being convinced of his innocence.
