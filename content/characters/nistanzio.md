@@ -9,4 +9,4 @@ relations:
 ---
 Nistanzio is a tall, thin and inoffensive elf guard who is partnered with Atrium.
 
-Georg subdued him as well. Nistanzio later raised the alarm after the party walked out.
+Nistanzio later raised the alarm after the party walked out.

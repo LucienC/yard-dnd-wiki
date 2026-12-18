@@ -16,6 +16,6 @@ Sankofa is a powerful wizard and high-ranking officer of the Tarradin, seen in f
 
 He organized the Forging Day event, locked down the Nexus when it was attacked and led the investigation. In a bar, he confirmed the truth about Operation Anvil and Hammer and warned the party to keep it secret. He has sent them messages through Cruncher.
 
-The party also met him in the past, visiting from the young Tarradin and looking no different. There he told them that Veritus, the living root, had been slain, brought Vaelithar a proposal called Operation Hammer and Anvil as an alternative to Sirene's, and was deeply shaken after reading Georg's mind.
+The party also met him in the past, visiting from the young Tarradin and looking no different. There he brought Vaelithar a proposal called Operation Hammer and Anvil as an alternative to Sirene's, and was deeply shaken after reading Georg's mind.
 
 In the present he brought the news that Lieko was lost. He later stopped time, read Stonebeard's memories, returned the party's gear, revealed Coots's cover and teleported them to Waldein.

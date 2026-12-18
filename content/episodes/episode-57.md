@@ -29,7 +29,7 @@ illustrations:
 ---
 In the laboratory of the fortress of Gorathan, the party faces three grown children: Abaddon and Até, the twins of Stonebeard and Sirius, and GJ, Georg's daughter. Leonas tumbles back from the Ethereal Plane, badly wounded, just as the fight starts. Centaurus raised the children to counter these four in particular, and closes himself off behind a wall of force with Vaelithar and Marin Kella.
 
-GJ burns her father and Stonebeard with her breath, and Até forces the two of them to attack each other. Stonebeard will not fight his children in earnest, Georg is stung to sleep and Rone is burned down. Following a hint from Petracore, Rone wakes Beanut, Calamity and Sirius. Até secretly tells Leonas that she kept Dahlia out of all this.
+GJ burns her father and Stonebeard with her breath, and Até forces the two of them to attack each other. Stonebeard will not fight his children in earnest, Georg is stung to sleep and Rone is burned down. Following a hint from Petracore, Rone wakes Beanut, Calamity and Sirius. Até secretly tells Rone that she kept his baby sister Dalia out of all this.
 
 As Leonas is about to be finished off, GJ turns on the twins and asks Calamity to get her father out. Down a hallway, the party hears babies crying.
 
@@ -37,7 +37,7 @@ As Leonas is about to be finished off, GJ turns on the twins and asks Calamity t
 
 1. Leonas tumbles back from the Ethereal Plane into the laboratory.
 2. GJ, Abaddon and Até fight their parents.
-3. Até tells Leonas that she hid Dahlia from them.
+3. Até tells Rone that she hid Dalia from them.
 4. Rone wakes Beanut, Calamity and Sirius.
 5. GJ turns against the twins, because she is old enough to remember her father.
 6. Calamity carries Georg away as babies are heard crying down a hallway.

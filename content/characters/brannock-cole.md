@@ -1,7 +1,7 @@
 ---
 name: Brannock Cole
 aliases: The Quartermaster
-race: Human
+race: Half-elf
 created: 2026-10-29
 relations:
   - Orion: acquaintance of (ep. 24) — Brannock Cole was buying drugs from Orion.

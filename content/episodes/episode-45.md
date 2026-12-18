@@ -8,7 +8,7 @@ cast:
   - Georg Jr.: Counts her first hoard, then helps to fight the demons and escapes to the Nexus.
   - Thimble: Guards Georg Jr. and calls on his patron in the oldest language he knows.
   - Thick: A tall demon with purple wings, one half of a pair of revolting brothers.
-  - Then: A squat demon with a comb-over, the other brother.
+  - Then: A demon with a comb-over, the other brother.
   - Coots: A talking construct cat and a ranking officer of the liberation movement.
   - Cruncher: Recruits Coots's friends to hunt Scarab for the Georg Force, and leaves no loose ends.
   - Dragon: A poisonous grung with a Scottish accent.

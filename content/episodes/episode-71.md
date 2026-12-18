@@ -8,7 +8,7 @@ cast:
   - Georg: Reunited with his daughter GJ and his father Beanut, and namesake of the Georg Force.
   - Rone Callidus: Hears demon voices after once drinking demon liquid and is possessed by the Unspoken. He asks his friends to sacrifice him if that is needed to kill it.
   - Leonas Azul: A Horizon Walker ranger who has visited the Ethereal Plane before. He scouts the demon fortress and is romantically involved with Selenia.
-  - Selenia Whiterose: Newly restored to her body, she travels with the party and reunites with GJ. She promises Rone she will stop him if the Unspoken turns him against them.
+  - Selenia Whiterose: Newly restored to her body, she travels with the party and reunites with GJ.
   - Georg Jr.: Georg's winged, stinger-bearing daughter, who has fought in the Ethereal Plane for what she guesses is years. She explains the blocked afterlife and stays with the party.
   - Beanut: Georg's long-absent father and a member of the Georg Force at Shellfield. He brought GJ to the Ethereal Plane after the fortress of Goreth exploded and says he is not dead.
   - Glasses: The party's handler, who was helping watch over the Azul family in Shozi's cave.
@@ -62,7 +62,7 @@ In the camp, Rone meets Vesh, an aasimar servant of the slain god, just as the c
 3. Leonas scouts the clawed demon fortress, the dying god in its grip and the caged soul pool, and is spotted and shelled.
 4. The party flees to Shellfield, the Georg Force's mobile turtle-shell headquarters.
 5. The Unspoken possesses Rone and speaks to the party, and Rone realizes it can perceive what he does.
-6. Selenia promises Rone she will not hesitate to stop him if the Unspoken uses him against them.
+6. GJ promises Rone she will not hesitate to stop him if the Unspoken uses him against them.
 7. The party meets the ghosts of Mother Brynn, Bruiser and Luchadarius.
 8. GJ reveals that the Unspoken has blocked the passage to the afterlife for a century, apparently turning souls into demons.
 9. Stonebeard plans to lure out Abaddon and Ate and talk Ate over to their side inside his rope trick.

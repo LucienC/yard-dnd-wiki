@@ -11,4 +11,4 @@ Marin Kella is a changeling spy who can take other people's shapes. She secretly
 
 In the past she gathered information for the captain, Vaelithar Moonfall, flirted in borrowed shapes, took on Calamity's form to tease a party member and guided Stonebeard unseen to the fortress. She fought Centaurus beside Vaelithar. By then her mouth was gone: something she saw in her nightmare broke something in her and she wiped it away.
 
-In the present she is the Seamstress, a serial killer who sews people's mouths shut. During the house arrest she knocked Leonas out and became a living shadow, and in the armory she killed Goots, the naked mole rat homunculus.
+In the present she is the Seamstress, a serial killer who sews people's mouths shut. After the party broke out of custody, she knocked Leonas out in the armory and became a living shadow, and later killed Goots, the naked mole rat homunculus.

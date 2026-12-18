@@ -6,7 +6,7 @@ created: 2026-10-29
 relations:
   - The Unspoken: member of (ep. 49)
   - Ghibli: enemy of (ep. 49)
-  - Tom Kench: enemy of (ep. 49) — Frightens him while posing as Georg
+  - Tom Kench: enemy of (ep. 48) — Frightens him while posing as Georg
   - Stillborn: enemy of (ep. 49) — They strike each other down
 ---
 Sardonicus is a demon infiltrator and paladin, a round, meatball-shaped figure with balding red hair, who fancies himself an actor.

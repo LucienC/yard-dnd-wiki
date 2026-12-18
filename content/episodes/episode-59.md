@@ -5,7 +5,7 @@ youtube: U2MV1KPEebY
 created: 2026-10-29
 cast:
   - Rone Callidus: Drinks the god sap to stop the argument, and starts hearing the commands sent to demons.
-  - Stonebeard: Insists on pressing the button, and does it while the others are distracted.
+  - Stonebeard: Unsure during the debate, presses the button in the end while the others are distracted.
   - Leonas Azul: Puts himself between the others and the button, then doubts whether anything he does can change fate.
   - Georg: Goes to destroy the button, later cleans out the Callidus family's rations and is reunited with little GJ.
   - Sirius: Holds the babies, makes her peace with Stonebeard and asks Leonas where to hide her children.

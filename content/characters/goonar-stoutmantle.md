@@ -8,4 +8,4 @@ relations:
 ---
 Goonar Stoutmantle is an older, barrel-chested dwarf who wears a Tarradin outfit. He is from Tenala.
 
-As leader of the group that took the party captive, Goonar insisted that they be brought alive to Tenala.
+Goonar, one of the group that took the party captive, insisted that they be taken alive to Tenala.

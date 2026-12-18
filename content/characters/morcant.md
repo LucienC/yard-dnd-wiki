@@ -11,7 +11,7 @@ relations:
   - Rone Callidus: enemy of (ep. 20)
   - Marikana: ward of (ep. 19) — High Chaplain of the god Marikana
 ---
-Morcant is a massive goliath cleric who served as the Queen's High Chaplain. He possessed a relic box holding a magical scale that exerts psychic influence on those who view it, an object credited with miraculous powers.
+Morcant is a massive goliath cleric who served as the Queen's High Chaplain. He possessed a boxed relic that looked like one of Marikana's scales but was really a device that exerts psychic influence on those who see it, an object credited with miraculous powers.
 
 He used the relic to manipulate the Queen and was identified as the source of her aggressive actions. Armed also with a gun, he was ultimately subdued by the party and left behind.
 

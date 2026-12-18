@@ -13,7 +13,7 @@ cast:
   - Depressed Bill: Crownforge's best and biggest-scale blacksmith, a morose man nearly 7 feet tall with a bowl cut and wide hips. He arms the graduates, and a schematic for an acid cannon sits on his desk.
   - Damascus: A minor demon about four and a half feet tall, red and spiky with horned arms, a huge chin and large fangs. He ambushes the cadets near a slaughtered goat and is killed by them.
 places:
-  - Alexon
+  - Alexhlan
   - Tenala
   - Crownforge
   - St. Mericana Education Growth Military Academy

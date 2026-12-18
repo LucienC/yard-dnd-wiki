@@ -9,6 +9,6 @@ relations:
 ---
 Ptor is a 28-year-old sea elf cadet of Hispanic heritage. A super senior and teacher's pet who has been through many schools, he aspires to be a general.
 
-He has been described as wielding a great sword named Happiness that he can barely lift, and also a thin, sharp sword.
+He wields a great sword named Happiness that he can barely lift.
 
-Ptor led the new platoon and grappled Damascus. He later drove Orion back with a flurry of groin punches, and afterwards promised to be a big brother to Harry.
+Ptor led the new platoon and grappled Damascus. He later did the splits and hit Orion in the groin over and over, and afterwards promised to be a big brother to Harry.

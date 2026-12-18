@@ -18,7 +18,7 @@ cast:
   - Stillborn: A new infiltrator who looks like an office clerk and copies Stonebeard.
   - Thick: Revived to say what happened in Waldein.
   - Then: Revived to say what happened in Waldein.
-  - Orion: Tells Stonebeard that Asherah is behind the invasion and that Sirius is in the Fortress of Gorathan.
+  - Orion: Tells Stonebeard that Sirius is in the Fortress of Gorathan, and believes him when he says Asherah is behind the invasion.
   - Stonebeard: Practises Orion's tree-felling trick and alarms the camp, then dreams of being Sirius's roommate.
   - Rone Callidus: Dreams of Seth, of a sister not yet born and of the god Veritus.
   - Leonas Azul: Has a nightmare about Sirene turning into Whisper.
@@ -48,13 +48,13 @@ In the Nexus, four Tarradin commanders hear Kattegat's report: blight in Waldein
 
 Centaurus revives Thick and Then, who report that the child of Shozi and Georg escaped through a portal with a sprite, and that an angel was there. He sends his infiltrators, joined by Stillborn, to Lieko's Drift Wall to pose as the heroes and cause chaos.
 
-In the past, Orion tells Stonebeard that Asherah is letting the demons in to reset the world, and that Sirius and the children are in the Fortress of Gorathan. At the Drift Wall, the false heroes quickly arouse suspicion and are led to Colonel Kinch. Back at Lastfield, the party sleeps and dreams.
+In the past, Stonebeard tells Orion that Asherah is letting the demons in to reset the world, and Orion tells him that Sirius and the children are in the Fortress of Gorathan. At the Drift Wall, the false heroes quickly arouse suspicion and are led to Colonel Kinch. Back at Lastfield, the party sleeps and dreams.
 
 ## Key events
 
 1. The Tarradin leave Lieko and Ustu to their fate.
 2. Thick and Then reveal that the dragon child escaped.
 3. Centaurus sends four infiltrators to the Drift Wall.
-4. Orion names Asherah and the Fortress of Gorathan.
+4. Stonebeard names Asherah, and Orion names the Fortress of Gorathan.
 5. The demon doubles meet Colonel Kinch.
 6. Rone meets Veritus in a dream.

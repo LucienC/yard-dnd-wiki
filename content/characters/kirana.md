@@ -11,4 +11,4 @@ relations:
 ---
 Kirana is a succubus and an assassin from the Crossroads. She had previously faked her death with the party's help. On meeting Rone again in a shop, bearing a wound on her neck, she gave him a sending stone and connected him with Bowman.
 
-She later fought cultists near the Hollow Fang Guild Hall and afterward offered the party condolences and information. On another occasion she disguised herself as a lizardfolk to visit Rone Callidus, threatening him with a rapier before being convinced of his innocence.
+She later fought cultists near the Hollow Fang Guild Hall and afterward offered the party condolences and information. On another occasion she disguised herself as a lizardfolk to visit Rone Callidus in his cell, threatening him with a rapier, and left undecided to check his story with the others.

@@ -13,6 +13,6 @@ relations:
 ---
 Centaurus is a demon lord who leads the demon war effort and commands armies from the Ethereal Plane and Asphodel.
 
-He appears to Leonas as his grandfather, wearing the face of a kindly old elf like Theonas Azul, and showed him the armies of Asphodel and the threat of a second war. He revived Thick and Then, sent the demon infiltrators to Lieko and set the terms of the arrangement with Ustu.
+He appeared to Leonas as his grandfather, wearing the face of a kindly old elf like Theonas Azul, and showed him the armies of Asphodel and the threat of a second war. He revived Thick and Then, sent the demon infiltrators to Lieko and set the terms of the arrangement with Ustu.
 
 He raised Abaddon, Até and GJ to counter their parents. In the Fortress of Gorathan he watched them fight from behind a wall of force, then stopped time, struck Rone and Leonas and left. He has since angrily handed Then over to Até.

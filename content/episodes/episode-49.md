@@ -11,7 +11,7 @@ cast:
   - Whisper: A powerful living necromancer who arrives with an undead horde to fight the demons. Devoted to Leonas, she revives his impostor, kills Ghibli and hints at a threat to Leonas's parents.
   - The Unspoken: The demons' wrathful, horned god, who addresses them as they hover near death. He warns of eternal torment and grants Sardonicus one last chance.
   - Noah: A suspicious member of the Lieko Defense Force who attacked the impostors. He falls in the bombardment and sits back up as the undead arrive.
-  - Tom Kench: A giant catfish the demons were sent to turn against the heroes. Frightened by Sardonicus, he swims for his life.
+  - Tom Kench: A huge catfish of a man whom the demons, posing as the heroes, meet at Drift Wall. Frightened by Sardonicus, he swims for his life.
   - Leonas Azul: In the past, joins the search for Calamity and Beanut.
   - Rone Callidus: In the past, joins the search for Calamity and Beanut.
   - Georg: In the past, joins the search for Calamity and Beanut.

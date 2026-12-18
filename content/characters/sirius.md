@@ -6,7 +6,7 @@ relations:
   - Dravos: ally of (ep. 26) — Sirius is working with Dravos.
   - Callon Redthorn: guardian of (ep. 27) — Sirius takes Prince Callon to safety.
   - Abaddon: parent of (ep. 50, 57, 58) — Abaddon is their son, twin of Até
-  - Até: parent of (ep. 57)
+  - Até: parent of (ep. 50, 57)
 ---
 Sirius is a demon rogue and deadly assassin. She entered the story as an enemy, attacking the party with Dravos on a mission to kill the prince. She could not kill Stonebeard, took Prince Callon to safety and vanished.
 

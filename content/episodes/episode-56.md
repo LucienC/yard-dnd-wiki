@@ -4,7 +4,7 @@ title: The Slow Riddler Quiz | Yard D&D | S1E56
 youtube: cc8ZvyNFCt8
 created: 2026-10-29
 cast:
-  - Ptor: A 28-year-old super senior cadet and teacher's pet who wields a thin, sharp sword. He drives Orion back with a flurry of groin punches and afterwards promises to be a big brother to Harry.
+  - Ptor: A 28-year-old super senior cadet and teacher's pet who wields the great sword Happiness. He does the splits and hits Orion in the groin over and over, and afterwards promises to be a big brother to Harry.
   - Mrs. Pog: A non-traditional cadet in her 50s, divorced with children, who fights with a bow. She fires an icy arrow from her G-string at Orion, survives the battle and is then beheaded by Ptor's falling sword.
   - Harry: A 17-year-old cadet who fights with two axes and was sent to the academy for smoking dragon reefer. He gets drunk, falls under Orion's control and has his throat cut, then revives and strikes Orion with a surge of light; his father is a paladin.
   - Sergeant F. Elliot: The cadets' harsh drill instructor, who made a deal with Orion expecting that no villagers would be hurt. Stabbed by Orion, he inspires the cadets and then dies detonating a pack strapped to his chest.

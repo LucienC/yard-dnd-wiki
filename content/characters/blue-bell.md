@@ -3,7 +3,7 @@ name: Blue Bell
 race: Minotaur
 created: 2026-10-29
 relations:
-  - Vesper: friend of (ep. 27) — Blue Bell states she is a friend of Vesper from work.
+  - Vesper: member of (ep. 27) — One of her women of service. Blue Bell introduces herself to the party as Sheorg's friend from work.
 ---
 Blue Bell is a large, monstrously jacked minotaur woman from the ladies' tent. She is a friend of Vesper and part of Vesper's group.
 

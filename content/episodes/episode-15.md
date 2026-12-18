@@ -5,7 +5,7 @@ youtube: 9NsMLyONYNk
 created: 2026-10-29
 cast:
   - Georg: A party member who dreams of the childhood day young Leonas rescued him, and who spots that the seizure notice in Manva is a fake.
-  - Stonebeard: A githyanki raised by halfling foster parents in Lil Shyd. He reveals that he came to Alexon from another planet as Prince Elias's bodyguard. He is the author of 'The Scary Apothecary'.
+  - Stonebeard: A githyanki raised by halfling foster parents in Lil Shyd. He reveals that he came to Alexhlan from another planet as Prince Elias's bodyguard. He is the author of 'The Scary Apothecary'.
   - Elias: Stonebeard's childhood friend, a githyanki prince. He died in the war, and his body was never recovered.
   - Fernello Halfpint: A halfling from Lil Shyd with sandy brown skin and wild red hair. He escorts the party to Manva on a chartered train.
   - Rone Callidus: A party member who has a nightmare about delivering the news of a friend's death.
@@ -19,14 +19,14 @@ cast:
 places:
   - Lil Shyd
   - Manva
-  - Alexon
+  - Alexhlan
   - Mori
 illustrations:
   - 0h17m03s: Stonebeard — his drawing of the party on the tree
   - 0h20m02s: Sensei Water Lotus
   - 1h21m11s: Barriston Oakenshield
 ---
-Back in Lil Shyd, a village of halflings, Stonebeard reveals that he and Elias are githyanki from another planet, sent to Alexon to rebuild their warlike race and take it over, and raised instead by halfling foster parents. He shows the party their graves among the roots of a great tree and carves the four of them into its trunk. Elias's body was never recovered from the war.
+Back in Lil Shyd, a village of halflings, Stonebeard reveals that he and Elias are githyanki from another planet, sent to Alexhlan to rebuild their warlike race and take it over, and raised instead by halfling foster parents. He shows the party their graves among the roots of a great tree and carves the four of them into its trunk. Elias's body was never recovered from the war.
 
 The party takes a chartered train built in Mori, the undead nation, to Manva, the capital of Tenala. On the way Rone Callidus relives telling parents that their son, his friend, was dead; Stonebeard relives Baron Barriston Oakenshield berating him for disobeying orders in the war; Leonas dreams of Selenia; and Georg remembers young Leonas helping him when bullies left him on his back covered in paint.
 
@@ -34,7 +34,7 @@ In Manva the party finds protests against illegal attainders, seizures of land a
 
 ## Key events
 
-1. Stonebeard reveals that he and Elias are githyanki from another planet, sent to conquer and repopulate Alexon.
+1. Stonebeard reveals that he and Elias are githyanki from another planet, sent to conquer and repopulate Alexhlan.
 2. Stonebeard shows the party the graves of his foster parents among the roots of a great tree.
 3. The party boards a Mori-built train to Manva.
 4. Rone has a nightmare about delivering the news of his friend's death.

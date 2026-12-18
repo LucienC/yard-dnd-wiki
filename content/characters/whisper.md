@@ -11,6 +11,6 @@ Whisper, also known as Sirene, is a dark-skinned elf with bone-white hair, a lev
 
 In the past she was a young scientist at the captain's camp who had found how to raise the dead with their minds intact. She wanted a deathless army to fight the demons and, secretly, a big family. She apologized to Leonas and gave him the seed of Veritus. She later arrived with an undead horde, devoted to Leonas, revived his impostor, killed Ghibli and hinted at a threat to Leonas's parents.
 
-The party found her again locked up in the Nexus, where she had been held for seventy years. She killed Goldric and raised him for Leonas, then left feeling betrayed, and armed a horde of zombies below the Nexus.
+The party first met her in the Nexus prison, in the middle of a jailbreak, after seventy years locked up. She killed Goldric and raised him for Leonas, then left feeling betrayed, and armed a horde of zombies below the Nexus.
 
 In Chico Hills she ruled her army from a throne of bodies on a demon tank, angry at Leonas over past romantic misunderstandings. Holding Stonebeard's demon double as proof of the party's innocence, she covered their retreat and dropped meteors to buy time as her army was buried.

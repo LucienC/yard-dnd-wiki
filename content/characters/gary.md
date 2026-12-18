@@ -8,4 +8,4 @@ relations:
 ---
 Gary is an unpleasant halfling who serves as a manager or shift lead at McNexus. Trevor came to realize that Gary had mocked him and given him a demeaning nickname.
 
-Gary was later found working in the derelict McNexus, reading a magazine, and was incapacitated by Georg.
+Gary was later found working in the derelict McNexus, reading a magazine, and was choked out by the charmed Atrium on Georg's order.

@@ -10,7 +10,7 @@ relations:
   - Aulstin: friend of (ep. 3) — Aulstin was Rone's best friend in childhood.
   - Seth Callidus: child of (ep. 21, 43, 47, 59) — Seth is Rone's undead father.
   - Sarah Callidus: child of (ep. 21, 43, 59) — Sarah is Rone's undead stepmother who considers him her son.
-  - Fernello Halfpint: friend of (ep. 25) — They are party members and interact closely during the crisis.
+  - Fernello Halfpint: friend of (ep. 25) — Fernello escorts the party through Camp Palethorn and fights alongside them.
   - Bowman: acquaintance of (ep. 40, 69) — Bowman is a contact of Rone who calls him via sending stone.
   - The Crossroads: acquaintance of (ep. 60) — The Crossroads once approached him.
   - Asherah: acquaintance of (ep. 63) — Rone references Asherah as being corrupt.
@@ -24,10 +24,10 @@ relations:
 ---
 Rone Callidus, often just Rone, is an undead changeling, a lore bard and grave cleric devoted to The Creeping Knight. He comes from Eagle Rock in Mori, where Seth and Sarah Callidus are his family, and he keeps the sword of his childhood friend Aulstin. He was alive during the war and served beside Stonebeard and Elias, though he does not remember it. He writes under the pen name John Pork, including 'The Life Between Us'.
 
-His shape-shifting has let him pose as Horizon, GJ, Sharkuterie, Orion, a guard named Thad Tector and the demon general Até. He investigated the plague, commanded pirates against the giant crab, preserved Selenia's body with Gentle Repose, kept the dying King alive, and slipped into Destrier's palace to free Shozi. He cast Revivify for the first time to raise Leonas, and has since raised Stonebeard and Shozi.
+His shape-shifting has let him pose as Horizon, GJ, Sharkuterie, Orion, a guard named Thad Tector and the demon general Até. He investigated the plague, commanded pirates against the giant crab, preserved Selenia's body with Gentle Repose, kept the dying King alive, and slipped into the tunnels under the Gilded Hippodrome to free Shozi. He cast Revivify for the first time to raise Leonas, and has since raised Stonebeard and Shozi.
 
 In the past he met a doppelganger, walked with his future father and, to stop an argument, drank the sap of the dead god. From then on he heard the commands sent to demons. Coquette's lifting of Asherah's curse made him a far stronger cleric. The Unspoken later turned him against his friends until he was knocked out, and the Creeping Knight saved him from death.
 
-Held in an anti-magic cell, he was freed by Coots, gained a Nine Lives Stealer sword and spoke at Petracore's burial, where she called him a child of death. The voice in his head brought the party into the Ethereal Plane. Possessed by the Unspoken there, he asked his friends to sacrifice him if that is what it takes to kill it.
+Held in an anti-magic cell, he was freed by Coots, and gained a Nine Lives Stealer sword. The dying Petracore called him a child of death, and he spoke at her burial. The voice in his head brought the party into the Ethereal Plane. Possessed by the Unspoken there, he asked his friends to sacrifice him if that is what it takes to kill it.
 
 **Sharkuterie.** At Camp Palethorn, Rone goes in disguise as a woman named Sharkuterie. Once Georg has won the party a way past the checkpoint guard, Rone steals the quartermaster's stash, and under its effect his shape-shifting makes Sharkuterie almost real. "Sharkuterie" later becomes the party's code word.

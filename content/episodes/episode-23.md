@@ -12,7 +12,7 @@ cast:
   - Fernello Halfpint: The King's herald, who escorts the party through Camp Palethorn and warns them to keep up their disguises.
   - Vesper: A snake-woman in the ladies' tent who is more than she seems, with a metallic syringe on the tip of her tail.
   - Blue Bell: A minotaur woman in the ladies' tent who asks Georg to get a confession out of a young official.
-  - General Terrence: Introduced as Terren, a young clerk of the office that sends out attainders, who is paid a gold piece to leave his post every day at dusk.
+  - General Terrence: Introduced as a young clerk of the office that sends out attainders, who is paid a gold piece to leave his post every day at dusk.
   - Brannock Cole: The camp quartermaster, sleepless and hooked on magical uppers, who pays two robed figures for more.
   - Thimble: Leonas's invisible sprite companion, who follows Georg into the brothel tent.
   - Dravos: The King's seer, who Vesper says never visits the tent.
