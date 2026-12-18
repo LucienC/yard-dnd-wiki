@@ -13,4 +13,4 @@ Fernello Halfpint is a halfling from Lil Shyd (Little Shyd), with sandy brown sk
 
 At Camp Palethorn he guided the party and warned them to keep up their disguises. He fought Prince Callon's kidnapper, was burned with acid and stabbed, and once healed struck back with a Guiding Bolt. He shielded the unconscious prince, got the guards to take the party to the King and beat the camp guards without killing them.
 
-He is the son of Dorian Halfpint, sheriff of Paulson. His mother died in childbirth and he permanently smells of hot dogs. After a deadly night in the Paulson tavern, when Fernello was still a baby, Dorian moved with him to Lil Shyd.
+He is the son of Dorian Halfpint, sheriff of Paulson. His mother died in childbirth and he permanently smells of hot dogs. After a deadly night in the Paulson tavern, when Fernello was still a baby, Dorian moved with him to Lil Shyd. His father named him after Sergeant Fernello Elliot, whose dog tag was left hanging in the tavern.

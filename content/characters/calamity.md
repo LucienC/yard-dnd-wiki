@@ -10,4 +10,4 @@ Calamity is a small, jet-black kobold who runs a tavern and bar in the Nexus. De
 
 A follower of the Creeping Knight, her old commander, she was ready to pay a debt she owed until the party bought her more time. Her bar has been a refuge when the Nexus was in turmoil, though she admitted telling the guards what she saw. She once ambushed the party in a forest, taking them for demon spies. Later she brought little GJ to the house along with the party's wanted posters and news of the warrants.
 
-In the past she was a lean young scout in black leather at the captain's camp, who did not yet know the party. She failed to return from a patrol with Beanut, was found unconscious in the fortress laboratory, and woke to help carry Georg to safety.
+In the past she was a lean young scout in black leather at the captain's camp, who did not yet know the party. She failed to return from a patrol with Beanut, was found unconscious in the fortress laboratory, and woke to help carry Georg to safety. She and Beanut were lovers in those days.
