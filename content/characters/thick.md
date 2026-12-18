@@ -6,7 +6,7 @@ relations:
   - Then: sibling of (ep. 45, 47, 71) — Brothers, later separated as punishment
   - The Unspoken: member of
 ---
-Thick is a tall violet demon with purple wings and an exposed rib cage. He is the brother of Then.
+Thick is a demon and the brother of Then. Despite his name he is the thin one: tall, with golden-orange skin, and also described with purple wings and an exposed rib cage.
 
 He attacked Thimble and GJ in Waldein. At one point fused with Then, he was resurrected by Centaurus and revealed information about the dragon child's escape.
 
