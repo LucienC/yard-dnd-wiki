@@ -37,6 +37,8 @@ code { background: #f4f4f4; padding: 0 3px; border-radius: 2px; font-size: 13px;
 }
 #logo img { border-radius: 50%; }
 #logo:hover { text-decoration: none; }
+/* Phones only: opens and closes the menu. */
+#menu-button { display: none; }
 #tagline { font-size: 12px; color: var(--muted); font-style: italic; white-space: nowrap; }
 #search {
   margin-left: auto; display: flex; align-items: center; position: relative;
@@ -74,9 +76,13 @@ code { background: #f4f4f4; padding: 0 3px; border-radius: 2px; font-size: 13px;
 #sidebar a.all { font-size: 12px; }
 #sidebar a:hover { background: #eaecef; text-decoration: none; }
 /* The Ko-fi button starts where the headings do, without a link's indent. */
-#sidebar a.kofi { padding: 0; margin-top: 18px; }
-#sidebar a.kofi:hover { background: none; }
-#sidebar a.kofi img { display: block; }
+#sidebar a.kofi {
+  display: flex; align-items: center; justify-content: center; gap: 6px; width: max-content;
+  margin-top: 18px; padding: 8px 10px; border-radius: 10px; white-space: nowrap;
+  background: #202020; color: #fff; font-size: 13px; font-weight: 700;
+}
+#sidebar a.kofi:hover { background: #202020; opacity: .85; }
+#sidebar a.kofi img { flex: none; }
 /* The GitHub logo stays at the bottom of the screen, under the menu. */
 #sidebar a.github { position: fixed; left: 10px; bottom: 10px; padding: 4px; width: 32px; color: var(--muted); background: var(--sidebar-bg); border-radius: 50%; }
 #sidebar a.github:hover { background: var(--sidebar-bg); }
@@ -84,6 +90,9 @@ code { background: #f4f4f4; padding: 0 3px; border-radius: 2px; font-size: 13px;
 
 #content { flex: 1; padding: 18px 28px 60px; min-width: 0; max-width: 1100px; }
 #edit-menu { float: right; position: relative; font-size: 13px; margin-top: 10px; }
+/* The way back to the list, above the title; the edit menu stays level with the title. */
+.crumb { font-size: 13px; margin-bottom: 4px; }
+#content:has(> .crumb) #edit-menu { margin-top: 32px; }
 #edit-menu summary { list-style: none; cursor: pointer; color: var(--link, #3366cc); }
 #edit-menu summary::-webkit-details-marker { display: none; }
 #edit-menu summary:hover { text-decoration: underline; }
@@ -117,7 +126,8 @@ li { margin: 3px 0; }
 
 /* ---------- infobox ---------- */
 .infobox {
-  float: right; clear: right; width: 300px; margin: 0 0 16px 20px;
+  /* -6px: the picture's top lines up with the rule under the first heading beside it. */
+  float: right; clear: right; width: 300px; margin: -6px 0 16px 20px;
   border: 1px solid var(--border); background: var(--bg-box);
   font-size: 13px; padding: 0;
 }
@@ -134,6 +144,7 @@ li { margin: 3px 0; }
 .infobox table { width: 100%; border-collapse: collapse; }
 .infobox th, .infobox td { padding: 5px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border-light); }
 .infobox th { width: 38%; font-weight: 700; background: #f1f4f8; }
+.infobox table:last-child tr:last-child > * { border-bottom: 0; }
 .infobox .ib-footer { padding: 6px 10px; font-size: 12px; color: var(--muted); }
 .infobox .thumb { width: 100%; display: block; border-bottom: 1px solid var(--border-light); }
 .infobox .portrait-img img { width: 100%; display: block; }
@@ -231,9 +242,16 @@ table.wiki-table tr:nth-child(even) td { background: #fafbfc; }
   #search { margin-left: 0; width: 100%; }
   #search input { flex: 1; width: auto; min-width: 0; }
   #layout { flex-direction: column; }
-  #sidebar { padding-bottom: 14px; width: auto; flex: none; display: flex; flex-wrap: wrap; gap: 4px 8px; border-right: none; border-bottom: 1px solid var(--border-light); }
-  #sidebar h3 { display: none; }
-  #sidebar a.github { position: static; }
+  #sidebar { padding: 8px 10px 14px; width: auto; flex: none; font-size: 15px; border-right: none; border-bottom: 1px solid var(--border-light); }
+  #sidebar a { padding: 7px 6px; }
+  #sidebar a.all { font-size: 14px; }
+  #sidebar a.github { position: static; margin-top: 12px; }
+  /* Without scripts the menu stays open: there is nothing to open it with. */
+  .js #menu-button {
+    display: block; margin-left: auto; padding: 4px 12px; font-size: 22px; line-height: 1.2;
+    background: #f8f9fa; border: 1px solid var(--border); border-radius: 3px; color: inherit; cursor: pointer;
+  }
+  .js #sidebar:not(.open) { display: none; }
   #content { padding: 14px 14px 48px; overflow-wrap: break-word; }
   .infobox { float: none; width: 100%; margin: 12px 0; }
   .wiki-table { display: block; overflow-x: auto; }

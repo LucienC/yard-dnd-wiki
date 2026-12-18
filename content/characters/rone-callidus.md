@@ -1,6 +1,6 @@
 ---
 name: Rone Callidus
-aliases: Chauncey, John Pork, Johnathan Pork, Sharkuterie, Charcuterie, Shakuerie
+aliases: Chauncey, John Pork, Johnathan Pork, Sharkuterie, Charcuterie
 short: Rone
 race: Undead changeling
 class: Cleric

@@ -25,6 +25,7 @@ export const epPage = (e, wiki) => {
     image: e.thumbnail,
     source: `episodes/${e.slug}.md`,
     body: `
+  <div class="crumb"><a href="${refs.href("/all-episodes.html")}">← All episodes</a></div>
   <h1 class="page-title">${esc(e.title)}</h1>
   <div class="clearfix">
     <div class="infobox">
@@ -63,6 +64,7 @@ export const placePage = (p, wiki) => {
     image: p.portrait && imageUrl(p.portrait),
     source: `places/${p.slug}.md`,
     body: `
+  <div class="crumb"><a href="${refs.href("/all-places.html")}">← All places</a></div>
   <h1 class="page-title">${esc(p.name)}</h1>
   <div class="clearfix">
     <div class="infobox">
@@ -71,7 +73,6 @@ export const placePage = (p, wiki) => {
       <table>
         ${infoboxRows(p, refs)}
       </table>
-      <div class="ib-footer"><a href="${refs.href("/all-places.html")}">All places</a></div>
     </div>
     <div>
       <h2>About</h2>

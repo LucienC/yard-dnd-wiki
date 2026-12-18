@@ -145,5 +145,27 @@ function initEditMenu() {
     setTimeout(() => (copy.textContent = "Copy email text"), 2000);
   });
 }
+// The phone menu. The list sits at the top of the page, under the bar that stays
+// on screen: opening it goes there, closing it returns to where the reader was.
+function initMenu() {
+  const button = document.getElementById("menu-button");
+  if (!button) return;
+  const menu = document.getElementById("sidebar");
+  let back = 0;
+  const set = (open) => {
+    menu.classList.toggle("open", open);
+    button.setAttribute("aria-expanded", String(open));
+  };
+  button.addEventListener("click", () => {
+    const open = !menu.classList.contains("open");
+    if (open) back = window.scrollY;
+    set(open);
+    window.scrollTo(0, open ? 0 : back);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") set(false);
+  });
+}
 init();
 initEditMenu();
+initMenu();

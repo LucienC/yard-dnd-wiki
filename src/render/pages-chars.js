@@ -18,6 +18,7 @@ export const charPage = (c, wiki) => {
     image: c.portrait && imageUrl(c.portrait),
     source: `characters/${c.slug}.md`,
     body: `
+  <div class="crumb"><a href="${refs.href("/all-characters.html")}">← All characters</a></div>
   <h1 class="page-title">${esc(c.name)}</h1>
   <div class="clearfix">
     <div class="infobox">
@@ -26,7 +27,6 @@ export const charPage = (c, wiki) => {
       <table>
         ${infoboxRows(c, refs)}
       </table>
-      <div class="ib-footer"><a href="${refs.href("/all-characters.html")}">All characters</a></div>
     </div>
     <div>
       <h2>Lore</h2>

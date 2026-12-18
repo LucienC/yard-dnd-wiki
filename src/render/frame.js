@@ -75,11 +75,12 @@ export function frame({ path, title, wiki, body, source, description, image, noi
 <link rel="icon" type="image/jpeg" href="${href("/images/logo.jpg")}">
 <link rel="stylesheet" href="${href("/wiki.css")}">
 <script src="${href("/search.js")}" defer></script>
-<script>window.BASE=${JSON.stringify(wiki.base ?? "").replace(/</g, "\\u003c")};</script>
+<script>window.BASE=${JSON.stringify(wiki.base ?? "").replace(/</g, "\\u003c")};document.documentElement.classList.add("js");</script>
 </head>
 <body>
 <div id="topbar">
   <a id="logo" href="${href("/")}"><img src="${href("/images/logo.jpg")}" alt="" width="32" height="32">The ${esc(s.title)} <span style="font-size:16px">Wiki</span></a>
+  <button type="button" id="menu-button" aria-label="Menu" aria-controls="sidebar" aria-expanded="false">☰</button>
   <form id="search" action="${href("/search.html")}" method="get">
     <input type="text" name="q" placeholder="Search the wiki..." autocomplete="off">
     <button type="submit">Search</button>
@@ -98,7 +99,7 @@ export function frame({ path, title, wiki, body, source, description, image, noi
     ${allLink("places", wiki.places)}
     <h3>About</h3>
     <a href="${href("/about.html")}">About this wiki</a>${s.kofiUrl ? `
-    <a class="kofi" href="${esc(s.kofiUrl)}" target="_blank" rel="noopener"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" alt="Buy Me a Coffee at ko-fi.com" width="143" height="36"></a>` : ""}${s.repo ? `
+    <a class="kofi" href="${esc(s.kofiUrl)}" target="_blank" rel="noopener"><img src="${href("/images/kofi-cup.png")}" alt="" width="26" height="21">Buy me a coffee</a>` : ""}${s.repo ? `
     <a class="github" href="https://github.com/${esc(s.repo)}" target="_blank" rel="noopener" aria-label="The wiki on GitHub">${GITHUB_MARK}</a>` : ""}
   </nav>
   <main id="content">${edit}${body}

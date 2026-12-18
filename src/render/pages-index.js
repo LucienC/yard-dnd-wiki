@@ -132,9 +132,9 @@ const aboutPage = (wiki) =>
   <h2>Mistakes and corrections</h2>
   <p>The story is long and complex, so there may be mistakes or misspelled names.
   </p>
-  <p>Participation, corrections and modifications are welcome: ${wiki.series.repo ? `create a
+  <p>Spotted a mistake or something missing? You can ${wiki.series.repo ? `open a
   <a href="https://github.com/${esc(wiki.series.repo)}/pulls" target="_blank" rel="noopener">pull request</a> on GitHub
-  ("✎ Suggest an edit" at the top of a page, then "GitHub", starts one)` : "create a pull request on GitHub"}${wiki.series.suggestEmail ? `, or send an
+  ("✎ Suggest an edit" at the top of a page, then "GitHub", starts one)` : "open a pull request on GitHub"}${wiki.series.suggestEmail ? `, or send an
   email to <a href="mailto:${esc(wiki.series.suggestEmail)}">${esc(wiki.series.suggestEmail)}</a>` : ""}.</p>${wiki.series.suggestEmail ? `
   <p>For an email, choose "Email" in the same menu: it opens a message with the page already filled in. If no
   mail app opens, "Copy email text" copies it, to paste into your webmail.
