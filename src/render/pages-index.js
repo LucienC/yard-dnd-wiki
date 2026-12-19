@@ -18,7 +18,7 @@ const mainPage = (wiki) => {
   return frame({
     path: "/index.html",
     wiki,
-    description: `Fan wiki of The ${s.title} Dungeons & Dragons campaign: characters, places, relationships and recaps of all ${s.episodeCount} episodes.`,
+    description: `Fan-made wiki of The ${s.title} campaign: characters, places, relationships and episode recaps.`,
     body: `
   <h1 class="page-title">Welcome to The ${esc(s.title)} Wiki</h1>
   <p class="main-lead">${esc(s.title)} is an ongoing Dungeons &amp; Dragons series by <strong>${esc(s.channel)}</strong>,
@@ -68,7 +68,7 @@ const allEps = (wiki) =>
   frame({
     path: "/all-episodes.html",
     title: "All episodes",
-    description: `All ${wiki.series.episodeCount} episodes of The ${wiki.series.title} D&D campaign, each with a recap.`,
+    description: `The episodes of The ${wiki.series.title} campaign, each with a recap.`,
     wiki,
     body: `
   <h1 class="page-title">Episodes</h1>
@@ -122,13 +122,13 @@ const aboutPage = (wiki) =>
   frame({
     path: "/about.html",
     title: "About",
-    description: `About the fan wiki of The ${wiki.series.title} D&D campaign: how it was made.`,
+    description: `About the fan-made wiki of The ${wiki.series.title} campaign.`,
     wiki,
     body: `
   <h1 class="page-title">About The ${esc(wiki.series.title)} Wiki</h1>
-  <p>A fan wiki of The Yard D&amp;D campaign, drafted from the transcripts of the
+  <p>A fan-made wiki of The Yard D&amp;D campaign<span data-nosnippet>, drafted from the transcripts of the
   <a href="https://www.youtube.com/playlist?list=${esc(wiki.series.id)}" target="_blank">${esc(wiki.series.title)} YouTube playlist</a>
-  and then reviewed and corrected by hand.</p>
+  and then reviewed and corrected by hand</span>.</p>
   <h2>Mistakes and corrections</h2>
   <p>The story is long and complex, so there may be mistakes or misspelled names.
   </p>
