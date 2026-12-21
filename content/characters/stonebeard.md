@@ -2,7 +2,7 @@
 name: Stonebeard
 aliases: Derek Water Hair, Stonebrad
 race: Githyanki
-class: Barbarian, Artificer
+class: Barbarian, Artificer (Artillerist)
 created: 2026-10-29
 relations:
   - Tenala: member of (ep. 2) — Stonebeard is from Tenala.
