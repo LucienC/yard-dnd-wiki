@@ -139,7 +139,7 @@ const aboutPage = (wiki) =>
   <p>For an email, choose "Email" in the same menu: it opens a message with the page already filled in. If no
   mail app opens, "Copy email text" copies it, to paste into your webmail.
   Add the episode and timestamp if you can. Suggestions are checked against
-  the episodes before they're added. You probably won't get a reply.</p>` : ""}
+  the episodes before they're added.</p>` : ""}
   <p>This is a small project, so for now these are the only ways to suggest an edit. If enough people show
   interest, I'll add others.</p>
   <h2>Illustrations</h2>
