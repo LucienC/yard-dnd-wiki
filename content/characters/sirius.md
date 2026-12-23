@@ -1,6 +1,6 @@
 ---
 name: Sirius
-race: Demon
+race: Demon, Tiefling
 created: 2026-10-29
 relations:
   - Dravos: ally of (ep. 26) — Sirius is working with Dravos.

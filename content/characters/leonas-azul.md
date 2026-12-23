@@ -2,7 +2,7 @@
 name: Leonas Azul
 aliases: Devon, Devon Rojo, Devon the Conqueror, Leonas, Lyra
 race: Sea elf
-class: Ranger
+class: Ranger, Warlock
 created: 2026-10-29
 relations:
   - Lisandre: cousin of (ep. 1) — Lisandre and Failen are cousins to Leonas.

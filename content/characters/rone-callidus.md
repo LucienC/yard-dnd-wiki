@@ -3,7 +3,7 @@ name: Rone Callidus
 aliases: Chauncey, John Pork, Johnathan Pork, Sharkuterie, Charcuterie
 short: Rone
 race: Undead changeling
-class: Cleric
+class: Cleric, Bard
 created: 2026-10-29
 relations:
   - Mori: member of (ep. 2) — Rone is from Mori and worships The Creeping Knight.

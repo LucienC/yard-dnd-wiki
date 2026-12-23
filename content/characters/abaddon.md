@@ -1,7 +1,7 @@
 ---
 name: Abaddon
 aliases: Abaddon the Flayed
-race: Demon
+race: Demon, Tiefling
 created: 2026-10-29
 relations:
   - Até: sibling of (ep. 50, 67) — Twins, the children of Stonebeard and Sirius

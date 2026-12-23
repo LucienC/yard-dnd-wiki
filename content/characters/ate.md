@@ -1,7 +1,7 @@
 ---
 name: Até
 aliases: Até the Unbound
-race: Demon
+race: Demon, Tiefling
 created: 2026-10-29
 relations:
   - The Unspoken: member of (ep. 42, 71) — A demon general of the Unspoken

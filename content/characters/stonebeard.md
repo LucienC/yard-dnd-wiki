@@ -1,6 +1,6 @@
 ---
 name: Stonebeard
-aliases: Derek Water Hair, Stonebrad
+aliases: Derek Water Hair, Stonebroad
 race: Githyanki
 class: Barbarian, Artificer (Artillerist)
 created: 2026-10-29
@@ -31,4 +31,4 @@ He fell in love with the demon assassin Sirius and talked her into giving back P
 
 After escaping house arrest he had his memories read by Sankofa, gained a ring of regeneration, reconciled with Leonas and fought the Gape King. In the Ethereal Plane he plans to get Até alone and win his children over.
 
-At Camp Palethorn, Stonebeard's drag name is Stonebrad.
+At Camp Palethorn, Stonebeard's drag name is Stonebroad.
