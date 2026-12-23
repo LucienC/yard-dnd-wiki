@@ -2,7 +2,7 @@
 name: Horizon
 created: 2026-10-29
 ---
-Horizon is the god of freedom and the sea, and Georg's patron. Accounts differ on the deity's appearance: Horizon is referred to both as female and as male, and Georg's god has been described as a turtle woman with large breasts. Rone once shapeshifted into that form to break Coquette's charm, and Georg's aura is linked to the god.
+Horizon is the god of freedom and the sea, and the god Georg serves as a paladin. Accounts differ on the deity's appearance: Horizon is referred to both as female and as male, and Georg's god has been described as a turtle woman with large breasts. Rone once shapeshifted into that form to break Coquette's charm, and Georg's aura is linked to the god.
 
 The people of Shattered Cove worship Horizon, whose temple there is a lighthouse that lights the city. A statue of Horizon also stands in the Hierophant's house.
 

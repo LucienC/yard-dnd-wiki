@@ -13,7 +13,7 @@ relations:
   - Shozi: lover of (ep. 6, 32, 40, 69, 70) — They were on bad terms for a while; Georg calls her the love of his life
   - Stonebeard: friend of (ep. 24, 40) — Comrades and best friends
   - Leonas Azul: friend of (ep. 30, 71) — Comrades
-  - Horizon: ward of (ep. 37) — Horizon is Georg's patron deity
+  - Horizon: ward of (ep. 37) — Horizon is Georg's god
   - The Tarradin: member of (ep. 3, 8, 9) — One of the party's four agents
   - The Unspoken: enemy of
 ---
